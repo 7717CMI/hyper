@@ -1,0 +1,28 @@
+{
+  "Europe": {
+    "By Product Type": {
+      "Type 1 (Bare-Metal)": {},
+      "Type 2 (Hosted)": {}
+    },
+    "By Vehicle Application Area": {
+      "Digital Cockpit and Infotainment Systems": {},
+      "Advanced Driver Assistance Systems (ADAS)": {},
+      "Connectivity and Gateway Systems": {},
+      "Body, Comfort and Chassis Control Functions": {}
+    },
+    "By Customer Type": {
+      "Automotive OEMs (Car Makers)": {},
+      "Tier-1 System Integration Players": {},
+      "Hypervisor/RTOS Vendors": {}
+    },
+    "By Region": {
+      "Germany": {},
+      "U.K.": {},
+      "Italy": {},
+      "France": {},
+      "Spain": {},
+      "Russia": {},
+      "Rest of Europe": {}
+    }
+  }
+}
